@@ -134,7 +134,7 @@ export function ContactPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <img src="/assets/icons/whatsapp.svg" alt="" aria-hidden="true" />
+                  <img src="/tiMed/assets/icons/whatsapp.svg" alt="" aria-hidden="true" />
                   <div className="link-info">
                     <span className="link-label">WhatsApp</span>
                     <span className="link-value">Message me anytime</span>

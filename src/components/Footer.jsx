@@ -44,7 +44,7 @@ export function Footer() {
             rel="noopener noreferrer"
             aria-label="Message me on WhatsApp"
           >
-            <img src="/assets/icons/whatsapp.svg" alt="" />
+            <img src="/tiMed/assets/icons/whatsapp.svg" alt="" />
           </a>
         </nav>
         <span className="footer-year mono">

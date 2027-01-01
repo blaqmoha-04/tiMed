@@ -37,7 +37,7 @@ export function HomePage() {
           >
             <div className="portrait-frame">
               <img
-                src="/assets/images/sadik-portrait.png"
+                src="/tiMed/assets/images/sadik-portrait.png"
                 alt="Portrait of Sadik Tijani Mohammed"
                 fetchPriority="high"
               />

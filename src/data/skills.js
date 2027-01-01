@@ -1,4 +1,4 @@
-const sprite = "/assets/icons/technology-logos.svg";
+const sprite = "/tiMed/assets/icons/technology-logos.svg";
 
 export const skillCategories = [
   {
@@ -65,7 +65,7 @@ export const skillCategories = [
       {
         name: "Playwright",
         description: "Browser automation and end-to-end testing",
-        icon: "/assets/icons/playwright.svg#playwright",
+        icon: "/tiMed/assets/icons/playwright.svg#playwright",
       },
     ],
   },
